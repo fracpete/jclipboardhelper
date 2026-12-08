@@ -4,7 +4,7 @@
   <modelVersion>4.0.0</modelVersion>
 
   <artifactId>jclipboardhelper</artifactId>
-  <version>0.1.4</version>
+  <version>0.1.5-SNAPSHOT</version>
   <packaging>jar</packaging>
 
   <name>jclipboardhelper</name>
@@ -37,7 +37,7 @@
     <connection>scm:git:ssh://git@github.com/fracpete/jclipboardhelper</connection>
     <developerConnection>scm:git:ssh://git@github.com/fracpete/jclipboardhelper</developerConnection>
     <url>https://github.com/fracpete/jclipboardhelper</url>
-    <tag>jclipboardhelper-0.1.4</tag>
+    <tag>HEAD</tag>
   </scm>
 
   <profiles>
