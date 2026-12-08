@@ -10,7 +10,7 @@ You can use the following dependency in your `pom.xml`:
 <dependency>
   <groupId>com.github.fracpete</groupId>
   <artifactId>jclipboardhelper</artifactId>
-  <version>0.1.2</version>
+  <version>0.1.4</version>
 </dependency>
 ```
 
