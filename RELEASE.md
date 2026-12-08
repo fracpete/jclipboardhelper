@@ -10,7 +10,7 @@ mvn release:clean release:prepare release:perform
 
 After the release run:
 
-```
+```bash
 git push
 ```
 
