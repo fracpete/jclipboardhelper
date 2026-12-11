@@ -98,6 +98,21 @@
       </plugins>
     </pluginManagement>
 
+    <resources>
+      <!-- Keep default resources -->
+      <resource>
+        <directory>src/main/resources</directory>
+      </resource>
+      <!-- Include project-root LICENSE in META-INF/ -->
+      <resource>
+        <directory>${project.basedir}</directory>
+        <targetPath>META-INF</targetPath>
+        <includes>
+          <include>LICENSE*</include>
+        </includes>
+      </resource>
+    </resources>
+
     <plugins>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
